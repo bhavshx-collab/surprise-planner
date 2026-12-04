@@ -1,4 +1,4 @@
-# AI Surprise Planner 🎁
+# AI Surprise Planner 
 
 <div align="center">
 
